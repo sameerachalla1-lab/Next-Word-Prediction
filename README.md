@@ -94,7 +94,6 @@ Conclusion
 
 This project demonstrates how Natural Language Processing can be used to predict the next word in a sentence using simple statistical language models. It provides a practical introduction to text processing and basic language prediction techniques.
 
----
 
 Project Type: Mini Project
 Domain: Natural Language Processing (NLP)
